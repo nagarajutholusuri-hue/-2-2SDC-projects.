@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Fish Fry",
+    "description": "Crispy fried fish marinated with Indian spices.",
+    "image": "fish_fry.jpg"
+  },
+  {
+    "name": "Fish Curry",
+    "description": "Spicy and tangy traditional fish curry.",
+    "image": "fish_curry.jpg"
+  },
+  {
+    "name": "Grilled Fish",
+    "description": "Juicy grilled fish with lemon and herbs.",
+    "image": "grilled_fish.jpg"
+  },
+
+  {
+    "name": "Chicken Tikka Kabab",
+    "description": "Tender chicken pieces grilled with tikka masala.",
+    "image": "chicken_tikka_kabab.jpg"
+  },
+  {
+    "name": "Seekh Kabab",
+    "description": "Spiced minced chicken shaped on skewers and grilled.",
+    "image": "seekh_kabab.jpg"
+  },
+  {
+    "name": "Malai Kabab",
+    "description": "Creamy and soft chicken malai kabab.",
+    "image": "malai_kabab.jpg"
+  },
+  {
+    "name": "Reshmi Kabab",
+    "description": "Silky smooth chicken kabab with mild spices.",
+    "image": "reshmi_kabab.jpg"
+  },
+  {
+    "name": "Hariyali Kabab",
+    "description": "Green herb marinated chicken kabab.",
+    "image": "hariyali_kabab.jpg"
+  },
+
+  {
+    "name": "Chicken Biryani",
+    "description": "Aromatic basmati rice cooked with chicken and spices.",
+    "image": "chicken_biryani.jpg"
+  },
+  {
+    "name": "Mutton Biryani",
+    "description": "Traditional dum biryani made with tender mutton.",
+    "image": "mutton_biryani.jpg"
+  },
+  {
+    "name": "Hyderabadi Biryani",
+    "description": "Famous spicy Hyderabadi style biryani.",
+    "image": "hyderabadi_biryani.jpg"
+  }
+]
